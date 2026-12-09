@@ -1,5 +1,3 @@
-# Customer_Behavior_Analysis
-Data analytics project showcasing behavior analysis using Python, SQL and Power BI
 # Customer Shopping Behavior Analysis
 
 ## Overview
